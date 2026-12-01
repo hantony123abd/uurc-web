@@ -63,10 +63,10 @@ describe("streamer signal", () => {
       "streamer_version",
       "streamer_flag",
     ]);
-    expect(STREAMER_CLIENT_VERSION).toBe("V3.1.14");
+    expect(STREAMER_CLIENT_VERSION).toBe("V4.15.1");
     expect(STREAMER_DEFAULT_SIGNAL_HEADER_VALUES).toEqual({
       "X-NRD-CONTROLLING": "0",
-      streamer_version: "V3.1.14",
+      streamer_version: "V4.15.1",
     });
     expect(buildStreamerSignalHeaders({ token: "room-token", gzipSdp: true }).streamer_flag).toBe(
       '{"sdp_flags":{"gzip_sdp":true}}',
@@ -220,7 +220,7 @@ describe("streamer signal", () => {
     expect(buildStreamerSignalHeaders({ token: "room-token" })).toEqual({
       "X-NRD-AUTH": "room-token",
       "X-NRD-CONTROLLING": "0",
-      streamer_version: "V3.1.14",
+      streamer_version: "V4.15.1",
       streamer_flag: '{"sdp_flags":{"gzip_sdp":true}}',
     });
   });

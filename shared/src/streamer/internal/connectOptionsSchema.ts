@@ -35,7 +35,7 @@ export const STREAMER_CAPTURE_TYPES = {
   CT_TERMINAL: 8,
 } as const;
 
-export const STREAMER_APP_CLIENT_VERSION = "4.23.0" as const;
+export const STREAMER_APP_CLIENT_VERSION = "4.49.0" as const;
 
 export const STREAMER_FEATURE_FLAG_FIELDS = [
   { tag: 1, name: "ff_capture_setting" },
